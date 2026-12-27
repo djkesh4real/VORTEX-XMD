@@ -1,10 +1,10 @@
 <p align="center">
-  <h1 align="center">💫 Vᴏʀᴛᴇx xᴍᴅ 💫</h1>
+  <h1 align="center">💫 Dj Kesh ᴍᴅ 💫</h1>
 </p>
 
 <div align="center"> 
   <a href="https://git.io/typing-svg"> 
-    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=VORTEX-XMD;Multi+Device+Whatsapp+Bot;Coded+By+Hans_Tz" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=Djkesh-XMD;Multi+Device+Whatsapp+Bot;Coded+By+Kesh_Tz" alt="Typing SVG" />
   </a> 
 </div>
 
@@ -13,7 +13,7 @@
     <img title="Followers" src="https://img.shields.io/github/followers/Mrhanstz?color=blue&style=flat-square">
   </a>
   <a href="https://github.com/Mrhanstz/VORTEX-XMD/stargazers/">
-    <img title="Stars" src="https://img.shields.io/github/stars/Mrhanstz/VORTEX-XMD?color=blue&style=flat-square">
+    <img title="Stars" src="https://img.shields.io/github/stars/Mrhanstz/kesh-XMD?color=blue&style=flat-square">
   </a>
   <a href="https://github.com/Mrhanstz/VORTEX-XMD/network/members">
     <img title="Forks" src="https://img.shields.io/github/forks/Mrhanstz/VORTEX-XMD?color=blue&style=flat-square">
